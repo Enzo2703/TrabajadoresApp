@@ -1,45 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp\\trabajadoresapp.web\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp\\trabajadoresapp.web\\views\\trabajador\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\views\\trabajador\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp\\trabajadoresapp.web\\trabajadoresapp.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\trabajadoresapp.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp\\trabajadoresapp.web\\views\\trabajador\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp.web\\views\\trabajador\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\views\\trabajador\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp\\trabajadoresapp.web\\controllers\\trabajadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\controllers\\trabajadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp.web\\views\\trabajador\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\views\\trabajador\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp\\trabajadoresapp.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp\\trabajadoresapp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp\\trabajadoresapp.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp\\trabajadoresapp.web\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp.web\\controllers\\trabajadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\controllers\\trabajadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp.web\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp\\trabajadoresapp.web\\models\\trabajador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|c:\\users\\user\\desktop\\cibertec\\trabajadoresapp\\trabajadoresapp.web\\models\\trabajador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{165D7D7C-2E85-4481-BDE2-B434333E1122}|TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj|solutionrelative:trabajadoresapp.web\\models\\trabajador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -50,49 +42,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 85,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": ".gitignore",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\.gitignore",
-              "RelativeDocumentMoniker": "TrabajadoresApp.Web\\.gitignore",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\.gitignore",
-              "RelativeToolTip": "TrabajadoresApp.Web\\.gitignore",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-02-14T01:57:00.602Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "TrabajadoresApp.Web",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj",
-              "RelativeDocumentMoniker": "TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj",
-              "RelativeToolTip": "TrabajadoresApp.Web\\TrabajadoresApp.Web.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-14T01:54:29.555Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Trabajador\\Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Trabajador\\Edit.cshtml",
               "RelativeDocumentMoniker": "TrabajadoresApp.Web\\Views\\Trabajador\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Trabajador\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Trabajador\\Edit.cshtml",
               "RelativeToolTip": "TrabajadoresApp.Web\\Views\\Trabajador\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -101,11 +63,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Trabajador\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Trabajador\\Index.cshtml",
               "RelativeDocumentMoniker": "TrabajadoresApp.Web\\Views\\Trabajador\\Index.cshtml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Trabajador\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Trabajador\\Index.cshtml",
               "RelativeToolTip": "TrabajadoresApp.Web\\Views\\Trabajador\\Index.cshtml",
               "ViewState": "AgIAABsAAAAAAAAAAAAAADIAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -114,81 +76,76 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Shared\\_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "TrabajadoresApp.Web\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "TrabajadoresApp.Web\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-14T00:45:37.702Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-14T00:45:37.702Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 2,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\appsettings.json",
               "RelativeDocumentMoniker": "TrabajadoresApp.Web\\appsettings.json",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\appsettings.json",
               "RelativeToolTip": "TrabajadoresApp.Web\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-02-14T00:37:06.796Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "TrabajadorController.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Controllers\\TrabajadorController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Controllers\\TrabajadorController.cs",
               "RelativeDocumentMoniker": "TrabajadoresApp.Web\\Controllers\\TrabajadorController.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Controllers\\TrabajadorController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Controllers\\TrabajadorController.cs",
               "RelativeToolTip": "TrabajadoresApp.Web\\Controllers\\TrabajadorController.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-13T23:05:44.474Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T23:05:44.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Program.cs",
+              "RelativeDocumentMoniker": "TrabajadoresApp.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Program.cs",
+              "RelativeToolTip": "TrabajadoresApp.Web\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T22:55:02.404Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Program.cs",
-              "RelativeDocumentMoniker": "TrabajadoresApp.Web\\Program.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Program.cs",
-              "RelativeToolTip": "TrabajadoresApp.Web\\Program.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-13T22:55:02.404Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
               "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Data\\AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "TrabajadoresApp.Web\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Data\\AppDbContext.cs",
               "RelativeToolTip": "TrabajadoresApp.Web\\Data\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-13T22:53:38.753Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T22:53:38.753Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 7,
               "Title": "Trabajador.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Models\\Trabajador.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Models\\Trabajador.cs",
               "RelativeDocumentMoniker": "TrabajadoresApp.Web\\Models\\Trabajador.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp\\TrabajadoresApp.Web\\Models\\Trabajador.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Cibertec\\TrabajadoresApp\\TrabajadoresApp.Web\\Models\\Trabajador.cs",
               "RelativeToolTip": "TrabajadoresApp.Web\\Models\\Trabajador.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-13T22:51:35.322Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T22:51:35.322Z"
             }
           ]
         }
